@@ -73,11 +73,11 @@ const amisha = {
 
 ## 💼 Experience
 
-**🔷 MERN Stack Developer — Skillfied Mentor** *(Feb 2026 – Present)*
+**🔷 MERN Stack Developer — Skillfied Mentor** *(Feb 2026 – May 2026)*
 - Built a complete authentication system with React.js, JWT + Refresh Tokens
 - Implemented secure password hashing and integrated frontend with backend APIs
 
-**🔷 SDE Intern — Flowaris Technology** *(Feb 2026 – Present)*
+**🔷 SDE Intern — Flowaris Technology** *(Feb 2026 – May 2026)*
 - Designed responsive UI for NovaLead Platform → improved user satisfaction by **15%**
 - Building a CRM Dashboard on a SaaS platform using the full MERN stack
 
